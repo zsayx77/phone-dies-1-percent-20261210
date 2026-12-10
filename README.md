@@ -8,13 +8,13 @@ A tiny stdlib-only Python program that writes one funny line about the moment a 
 
 ## The joke
 
-> My phone's been at 1% for twenty minutes. It's not dying, it's enjoying the panic.
+> My phone's been at 1% for twenty minutes. It's not dying, it's enjoying watching me panic.
 
 82 characters, one line, no trailing newline.
 
 ## Why this line
 
-It is built on the most lived-in detail of the moment — 1% that refuses to die for twenty minutes — and the turn gives the phone a motive: it is not dying, it is enjoying the panic. Warm, self-recognising, and tight enough to land in one breath.
+It is built on the most lived-in detail of the moment — 1% that refuses to die for twenty minutes — and the turn gives the phone a motive: it is not dying, it is enjoying watching me panic. Warm, self-recognising, and tight enough to land in one breath.
 
 ## Run it
 
