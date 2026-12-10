@@ -10,7 +10,7 @@ A tiny stdlib-only Python program that writes one funny line about the moment a 
 
 > My phone's been at 1% for twenty minutes. It's not dying, it's enjoying watching me panic.
 
-82 characters, one line, no trailing newline.
+90 characters, one line, no trailing newline.
 
 ## Why this line
 
